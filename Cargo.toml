@@ -1,0 +1,19 @@
+[package]
+name = "yolo-trt-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies] 
+anyhow = "1" 
+clap = { version = "4", features = ["derive"] } 
+image = "0.25" 
+imageproc = "0.25" 
+ndarray = { version = "0.15.6", features = ["rayon"] } 
+noise = "0.9" 
+num-traits = "0.2" 
+nokhwa = { version = "0.10", features = ["input-v4l", "output-threaded"] } 
+ort = { version = "1.16.1", features = ["download-binaries"], default-features = false } 
+rayon = "1" 
+thiserror = "1.0.69"
+minifb="0.25.0"
+
